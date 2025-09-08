@@ -12,4 +12,8 @@ export class DogService {
   public greet(): string {
     return 'My name is Rokki';
   }
+
+  public modifyDetail(): string {
+    return 'Succesifully modify';
+  }
 }
