@@ -18,7 +18,7 @@ export class DogController {
   public getHello(): string {
     return this.appService.getHello();
   }
-  @Get('greet/:id/:dogId/:mushuqId')
+  @Get('greet/:id/')
   public introduce(@Req() request: Request, @Res() response: Response): string {
     console.log('param', request.params);
     console.log('param', request.query);
